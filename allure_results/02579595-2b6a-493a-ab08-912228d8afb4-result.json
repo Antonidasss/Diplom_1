@@ -1,0 +1,1 @@
+{"name": "test_ingredient_modal_close[chrome]", "status": "skipped", "parameters": [{"name": "browser", "value": "'chrome'"}], "start": 1778340897490, "stop": 1778340897490, "uuid": "35615c39-7582-4226-a251-3251053c2cfc", "testCaseId": "356e240200c5aab13e540c660b6e48d5", "fullName": "tests.test_constructor.TestConstructor#test_ingredient_modal_close"}

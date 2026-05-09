@@ -1,0 +1,1 @@
+{"name": "test_transition_to_constructor[firefox]", "status": "skipped", "parameters": [{"name": "browser", "value": "'firefox'"}], "start": 1778322346731, "stop": 1778322346731, "uuid": "a5222918-818c-45de-8c09-f05d2a01395d", "testCaseId": "e4e437f4b5835f234c481e37133be35e", "fullName": "tests.test_constructor.TestConstructor#test_transition_to_constructor"}
