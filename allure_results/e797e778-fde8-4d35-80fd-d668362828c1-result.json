@@ -1,0 +1,1 @@
+{"name": "test_ingredient_modal_open[firefox]", "status": "skipped", "parameters": [{"name": "browser", "value": "'firefox'"}], "start": 1778341628631, "stop": 1778341628631, "uuid": "5bb53172-a32b-4798-ba0a-c75f525014eb", "testCaseId": "46f6aca2eff1076505a5232f336632e2", "fullName": "tests.test_constructor.TestConstructor#test_ingredient_modal_open"}
