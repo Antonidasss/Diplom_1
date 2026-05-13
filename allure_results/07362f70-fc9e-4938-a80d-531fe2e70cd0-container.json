@@ -1,0 +1,1 @@
+{"uuid": "adafce15-d355-4521-be8a-e62c5736bca9", "children": ["7b8cd5e6-5c91-4913-a27e-d659488c8e4f"], "befores": [{"name": "global_delay", "status": "passed", "start": 1778676159578, "stop": 1778676159578}], "afters": [{"name": "global_delay::0", "status": "passed", "start": 1778676159823, "stop": 1778676160823}], "start": 1778676159578, "stop": 1778676160823}

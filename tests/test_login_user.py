@@ -1,7 +1,6 @@
+# test_login_user.py
 import allure
-import requests
-from conftest import BASE_URL
-
+from constants import BASE_URL, ENDPOINT_LOGIN, ERROR_EMAIL_OR_PASSWORD_INCORRECT
 
 @allure.story('Логин пользователя')
 class TestLoginUser:
@@ -13,7 +12,7 @@ class TestLoginUser:
             "password": registered_user['password']
         }
         response = session.post(
-            f'{base_url}/api/auth/login',
+            base_url + ENDPOINT_LOGIN,
             json=login_data,
             timeout=30
         )
@@ -30,13 +29,14 @@ class TestLoginUser:
             "password": "wrong_password"
         }
         response = session.post(
-            f'{base_url}/api/auth/login',
+            base_url + ENDPOINT_LOGIN,
             json=login_data,
             timeout=30
         )
         assert response.status_code == 401
         assert response.json()['success'] is False
-        assert response.json()['message'] == 'email or password are incorrect'
+        # Полная проверка сообщения
+        assert response.json()['message'] == ERROR_EMAIL_OR_PASSWORD_INCORRECT
 
     @allure.title('Вход с несуществующим email – ошибка')
     def test_login_nonexistent_email(self, base_url, session):
@@ -45,10 +45,11 @@ class TestLoginUser:
             "password": "anypass"
         }
         response = session.post(
-            f'{base_url}/api/auth/login',
+            base_url + ENDPOINT_LOGIN,
             json=login_data,
             timeout=30
         )
         assert response.status_code == 401
         assert response.json()['success'] is False
-        assert response.json()['message'] == 'email or password are incorrect'
+        # Такое же сообщение
+        assert response.json()['message'] == ERROR_EMAIL_OR_PASSWORD_INCORRECT
